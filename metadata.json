@@ -1,0 +1,6 @@
+{
+  "name": "KarnatakaCare AI — Nearby Hospitals & Doctor Recommendation System",
+  "description": "AI-powered hospital triage, specialist doctor recommendation, live 31-district Karnataka Google Maps navigation, patient OPD/IPD visit records, and clinical administration platform.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
